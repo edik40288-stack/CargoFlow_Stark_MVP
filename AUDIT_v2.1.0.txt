@@ -1,0 +1,19 @@
+CargoFlow Stark MVP v2.1.0 STABLE
+
+Что сделано:
+- Core.kt переписан полностью.
+- Client MainActivity.kt переписан полностью.
+- Driver MainActivity.kt переписан полностью.
+- Удалены проблемные обёртки с LazyListScope.
+- Нет вложенных item/items DSL.
+- Нет зависимости от импортов clip в приложениях.
+- Экраны используют стандартные LazyColumn/Column конструкции.
+- Backend и Windows launcher сохранены из уже запустившейся версии.
+- Удалены старая SQLite база, PID, логи и __pycache__.
+- Версии APK подняты до 2.1.0 / versionCode 21.
+
+Запуск:
+.\START_ALL.bat
+
+Только сборка:
+.\BUILD_BOTH.bat

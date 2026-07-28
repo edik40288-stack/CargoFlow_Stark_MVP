@@ -1,0 +1,12 @@
+CargoFlow Stark MVP v2.0.7
+
+Исправлено:
+1. LazyListScope DSL больше не помечается @Composable.
+2. Добавлен обязательный импорт androidx.compose.ui.draw.clip в оба приложения.
+3. Полностью переписан DProfile, устранено вложенное item внутри другого item.
+4. Повторно проверены Kotlin-скобки, XML, Python backend и PowerShell launcher.
+
+Запуск:
+1. Backend уже может быть запущен.
+2. Для сборки и установки: .\START_ALL.bat
+3. Только сборка APK: .\BUILD_BOTH.bat
