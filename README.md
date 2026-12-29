@@ -81,3 +81,14 @@ Before public launch, the following security measures must be implemented:
 
 ## License
 This project is licensed under the MIT License.
+
+
+## Architecture map and MVP boundaries
+
+The Android project has three Gradle modules: `:clientApp`, `:driverApp`, and shared `:core`. The shared module currently contains both Compose UI components and an API helper. The Python backend is a separate FastAPI application in `backend/` with SQLite persistence.
+
+Order negotiation, offer acceptance, sandbox payment records, status history, notifications, and REST-based messaging are represented in the local MVP. Do not describe this as GPS live tracking or WebSocket real-time chat: those capabilities are not established by the current implementation.
+
+See [Russian repository guide](docs/REPOSITORY_GUIDE_RU.md) for the end-to-end order flow, module responsibilities, known coupling, and refactoring priorities.
+
+**Maturity:** local MVP/prototype, not production-ready logistics infrastructure. The security and provider integrations listed above are prerequisites for public launch, not completed features. The smoke test is a backend workflow test; it does not replace Android UI tests or production integration tests.
