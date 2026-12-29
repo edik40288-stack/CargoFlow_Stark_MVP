@@ -1,14 +1,14 @@
 # CargoFlow Stark MVP
 
-**CargoFlow** is a complete Minimum Viable Product (MVP) logistics platform designed for cargo transportation. The system consists of two Android applications (for Clients and Drivers) and a unified FastAPI backend, providing a seamless experience for managing freight orders, tracking, and communication.
+**CargoFlow** is a local logistics MVP/prototype for exploring cargo-order workflows. The system consists of two Android applications (for Clients and Drivers) and a unified FastAPI backend, covering freight orders, driver offers, status updates, and REST-based communication in a local sandbox.
 
 ## Features
 
 - **Dual Android Applications**: Native Android apps built with Kotlin and Jetpack Compose for both Clients (cargo owners) and Drivers (carriers).
-- **FastAPI Backend**: A robust Python backend handling authentication, order management, status tracking, and real-time messaging.
+- **FastAPI Backend**: A robust Python backend handling authentication, order management, status tracking, and REST-based messaging.
 - **Order Lifecycle Management**: Complete status machine for shipments (Confirmed → Driver to Pickup → At Pickup → Cargo Loaded → In Transit → At Destination → Delivered).
 - **Driver Offers System**: Drivers can view available orders and submit competitive price/ETA offers.
-- **Real-time Chat**: Integrated messaging system between clients and drivers for specific orders.
+- **Order Messaging (REST)**: Integrated messaging system between clients and drivers for specific orders.
 - **Incident Reporting**: Mechanism for drivers to report incidents or issues during transit.
 - **Sandbox Provider Architecture**: Modular adapter pattern for SMS, Payments, Maps, Push Notifications, Storage, KYC, and Insurance, allowing easy switching between local sandbox and production providers.
 - **Modern UI/UX**: Material 3 design system with glass-morphism effects and holographic backgrounds.
